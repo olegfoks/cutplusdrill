@@ -1,7 +1,7 @@
 {
-  "version": "0.92",
+  "version": "0.93",
   "url": "https://raw.githubusercontent.com/olegfoks/cutplusdrill/main/CutDrill.exe",
-  "sha256": "985f52cd617ba44c8484299088bed1386142da4a1ca3dda73be0a44834327855",
-  "notes": "Pataisytas atnaujinimo perleidimas (klaida „Failed to load Python DLL“ po atnaujinimo).",
+  "sha256": "61937a121594df4a907b90b5433a6a28724d2285c9494917bef18fde2f7fb43c",
+  "notes": "Bandomasis atnaujinimas 0.93 (atnaujinimo perleidimo patikra).",
   "pack_url": "https://raw.githubusercontent.com/olegfoks/cutplusdrill/main/sablonai.json"
 }
