@@ -1,7 +1,7 @@
 {
-  "version": "0.93",
+  "version": "0.94",
   "url": "https://raw.githubusercontent.com/olegfoks/cutplusdrill/main/CutDrill.exe",
-  "sha256": "61937a121594df4a907b90b5433a6a28724d2285c9494917bef18fde2f7fb43c",
-  "notes": "Bandomasis atnaujinimas 0.93 (atnaujinimo perleidimo patikra).",
+  "sha256": "32c59b3255f5612c007798ebf889457ea2ed92d83200e582e357471fcd68e66d",
+  "notes": "Lipdukai: pridėta pagaminimo data (6 eilutė) ir detalės schema su matmenimis bei kantuojamomis pusėmis (galima išjungti skirtuke Lipdukai).",
   "pack_url": "https://raw.githubusercontent.com/olegfoks/cutplusdrill/main/sablonai.json"
 }
