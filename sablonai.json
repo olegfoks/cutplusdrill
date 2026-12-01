@@ -1,0 +1,149 @@
+{
+  "version": 1,
+  "templates": {
+    "Vyriai 35 (šabl. 3 lygių)": {
+      "description": "Ø35, 22 mm nuo krašto, 100 mm nuo viršaus/apačios; ≥1200 + vidurys; ≥1800 – 4 vyriai",
+      "criterion": "H",
+      "rules": [
+        {
+          "min": "0",
+          "max": "1200",
+          "holes": "22,100,d35,M_Y"
+        },
+        {
+          "min": "1200",
+          "max": "1800",
+          "holes": "22,100,d35,M_Y; 22,H/2,d35"
+        },
+        {
+          "min": "1800",
+          "max": "",
+          "holes": "22,100,d35,M_Y; 22,H/3,d35; 22,2*H/3,d35"
+        }
+      ]
+    },
+    "Anga Ø125 frezuojama (gartraukis)": {
+      "description": "Apskritimas Ø125 detalės centre, išfrezuojamas freza (FR). Trajektorija = 125 − frezos Ø",
+      "criterion": "H",
+      "rules": [
+        {
+          "min": "0",
+          "max": "",
+          "holes": "W/2,H/2,d125,FR"
+        }
+      ]
+    },
+    "Minifix 15 + kaištis 5": {
+      "description": "Ekscentrikas Ø15 (gylis 12.5), 34 mm nuo krašto, 50 mm nuo kampų",
+      "criterion": "H",
+      "rules": [
+        {
+          "min": "0",
+          "max": "600",
+          "holes": "34,50,d15,M_Y"
+        },
+        {
+          "min": "600",
+          "max": "",
+          "holes": "34,50,d15,M_Y; 34,H/2,d15"
+        }
+      ]
+    },
+    "Kaiščiai 8": {
+      "description": "Medinis kaištis Ø8, 37 mm nuo krašto, 50 mm nuo kampų (plokštuma 10–12 mm)",
+      "criterion": "H",
+      "rules": [
+        {
+          "min": "0",
+          "max": "600",
+          "holes": "37,50,d8,M_Y"
+        },
+        {
+          "min": "600",
+          "max": "",
+          "holes": "37,50,d8,M_Y; 37,H/2,d8"
+        }
+      ]
+    },
+    "Konfirmatas 7": {
+      "description": "Pro skylė Ø7 plokštumoje, 37 mm nuo krašto, 50 mm nuo kampų (galas – Ø5 horizontaliai, atskirai)",
+      "criterion": "H",
+      "rules": [
+        {
+          "min": "0",
+          "max": "600",
+          "holes": "37,50,d7,M_Y"
+        },
+        {
+          "min": "600",
+          "max": "",
+          "holes": "37,50,d7,M_Y; 37,H/2,d7"
+        }
+      ]
+    },
+    "Rankena 96": {
+      "description": "Rankenos skylės Ø5, tarpas 96 mm, centras ties detalės viduriu; 50 mm nuo krašto",
+      "criterion": "H",
+      "rules": [
+        {
+          "min": "0",
+          "max": "",
+          "holes": "50,H/2-48,d5; 50,H/2+48,d5"
+        }
+      ]
+    },
+    "Rankena 128": {
+      "description": "Rankenos skylės Ø5, tarpas 128 mm, centras ties detalės viduriu; 50 mm nuo krašto",
+      "criterion": "H",
+      "rules": [
+        {
+          "min": "0",
+          "max": "",
+          "holes": "50,H/2-64,d5; 50,H/2+64,d5"
+        }
+      ]
+    },
+    "Rankena 160": {
+      "description": "Rankenos skylės Ø5, tarpas 160 mm, centras ties detalės viduriu; 50 mm nuo krašto",
+      "criterion": "H",
+      "rules": [
+        {
+          "min": "0",
+          "max": "",
+          "holes": "50,H/2-80,d5; 50,H/2+80,d5"
+        }
+      ]
+    },
+    "Rankena 192": {
+      "description": "Rankenos skylės Ø5, tarpas 192 mm, centras ties detalės viduriu; 50 mm nuo krašto",
+      "criterion": "H",
+      "rules": [
+        {
+          "min": "0",
+          "max": "",
+          "holes": "50,H/2-96,d5; 50,H/2+96,d5"
+        }
+      ]
+    }
+  },
+  "tools": [
+    {
+      "num": "",
+      "type": "drill",
+      "name": "Grąžtas 7 mm",
+      "dia": "7",
+      "rpm": "6000",
+      "feed": "3000",
+      "depth": "18"
+    },
+    {
+      "num": "",
+      "type": "drill",
+      "name": "Ekscentriko grąžtas 15 mm",
+      "dia": "15",
+      "rpm": "5000",
+      "feed": "2000",
+      "depth": "12.5"
+    }
+  ]
+}

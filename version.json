@@ -1,0 +1,7 @@
+{
+  "version": "0.90",
+  "url": "https://raw.githubusercontent.com/olegfoks/cutplusdrill/main/CutDrill.exe",
+  "sha256": "0dcff405d42444ef514ad9dd7c738d5bceb0b4b554a66ffdf9e225685fa7fe85",
+  "notes": "Atnaujinimų sistema, spintelių sujungimo būdai (konfirmatai, savisriegiai, minifix, kaiščiai), šriftų spalvų taisymai.",
+  "pack_url": "https://raw.githubusercontent.com/olegfoks/cutplusdrill/main/sablonai.json"
+}
