@@ -1,7 +1,7 @@
 {
-  "version": "0.952",
+  "version": "0.954",
   "url": "https://raw.githubusercontent.com/olegfoks/cutplusdrill/main/CutDrill.exe",
-  "sha256": "c96c2556417f352887573dee3d27489044ec092a99f6251973919dc8fd231db3",
-  "notes": "• Spintelės: fasadų 0/1/2, fasadai atskirai kitai plokštei\n• „Lin“ grupės: fasadai vienoje linijoje (tęstinė tekstūra), komplektais, linijos dedamos pirmos\n• Išdėstyme detales galima sukeisti pele (sukeitimai pereina į G-kodą)\n• Importas iš CSV/Excel atpažįsta „Lin“\n• Ataskaita: kaina pagal pjautą kvadratūrą, staklės 0 = neskaičiuoti, papildomos išlaidos\n• Atnaujinimų adresas paslėptas",
+  "sha256": "cb30a3e54b36a7409c0faee4587f2523d42a649de9f89c1e034ed4204488cf24",
+  "notes": "• Skylės be grąžto (Ø35, Ø15, Ø12, Ø8…) automatiškai frezuojamos, jei telpa freza\n• Skirtuke „Gręžimas“ – galima įjungti/išjungti ir redaguoti frezavimo gylių lentelę\n• Gylis ribojamas: plokštė − 1 mm, kišenė nepramušama",
   "pack_url": "https://raw.githubusercontent.com/olegfoks/cutplusdrill/main/sablonai.json"
 }
