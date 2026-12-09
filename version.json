@@ -1,7 +1,7 @@
 {
-  "version": "0.957",
+  "version": "0.958",
   "url": "https://raw.githubusercontent.com/olegfoks/cutplusdrill/main/CutDrill.exe",
-  "sha256": "d0bf1216851522d8aced1dcb105c1cbd3657ac97aba3fc485b180b84e2c7e73a",
-  "notes": "• Frezuojamų skylių (FR ir vietoj gręžimo) atskiri padavimai: apskritimų ir įsiveržimo (skirtukas „Gręžimas“)\n• Ø7 su freza Ø6 ir didesnės skylės be grąžto frezuojamos automatiškai\n• Licencija: pastovus Hardware ID",
+  "sha256": "99edabb49493c200754e19ded7d40813378a9cce3f9d55f53224e9fd2e4e10fe",
+  "notes": "• Lipdukas: lapo išdėstymo miniatiūra, šios detalės vieta juoda\n• Po atnaujinimo atstatomi Windows kintamieji (nesikeičia Hardware ID, nedingsta nustatymai)\n• Frezuojamų skylių atskiri padavimai, automatinis frezavimas vietoj gręžimo",
   "pack_url": "https://raw.githubusercontent.com/olegfoks/cutplusdrill/main/sablonai.json"
 }
