@@ -1,7 +1,7 @@
 {
-  "version": "0.961",
+  "version": "0.962",
   "url": "https://raw.githubusercontent.com/olegfoks/cutplusdrill/main/CutDrill.exe",
-  "sha256": "55a11207dd0ce8419565c3a51e3f9aa5178048785a851f27bc775898a73f5db2",
-  "notes": "• Gręžimo šablono pavadinimas lentelėje gali būti sutrumpintas (pvz. @Vyriai → Vyriai 35), jei vienareikšmiškas\n• Frezuojamos kišenės iš centro į išorę, QR: projektas_detalės Nr., atnaujinimų langas veikia iškart",
+  "sha256": "88fc039d56133e86a89691368fc6515452aa385a68f761d0d8fc5d2db214dfb6",
+  "notes": "• Lipdukas: papildoma eilutė „PJOVIMAS (be kanto)“ – faktiškai išpjautas dydis\n• Gręžimo šablonų pavadinimai gali būti sutrumpinti (@Vyriai)\n• Frezuojamos kišenės iš centro į išorę, QR: projektas_detalės Nr.",
   "pack_url": "https://raw.githubusercontent.com/olegfoks/cutplusdrill/main/sablonai.json"
 }
