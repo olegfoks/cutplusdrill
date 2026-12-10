@@ -1,7 +1,7 @@
 {
-  "version": "0.958",
+  "version": "0.960",
   "url": "https://raw.githubusercontent.com/olegfoks/cutplusdrill/main/CutDrill.exe",
-  "sha256": "99edabb49493c200754e19ded7d40813378a9cce3f9d55f53224e9fd2e4e10fe",
-  "notes": "• Lipdukas: lapo išdėstymo miniatiūra, šios detalės vieta juoda\n• Po atnaujinimo atstatomi Windows kintamieji (nesikeičia Hardware ID, nedingsta nustatymai)\n• Frezuojamų skylių atskiri padavimai, automatinis frezavimas vietoj gręžimo",
+  "sha256": "2dc1c975689b28727e74bf431199d8a2eefa50281c805a4561b7dd228bbdd25f",
+  "notes": "• Frezuojamos kišenės (Ø35 vyriai) frezuojamos iš centro į išorę – nebelieka lūžtančių vidurių\n• QR lipduke: projektas_detalės Nr.\n• Atnaujinimų lange mygtukas „Atnaujinti“ dabar veikia iškart\n• Importas: antraštė „Sukti“; lipduke lapo išdėstymas",
   "pack_url": "https://raw.githubusercontent.com/olegfoks/cutplusdrill/main/sablonai.json"
 }
