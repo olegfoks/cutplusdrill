@@ -1,7 +1,7 @@
 {
-  "version": "0.962",
+  "version": "0.963",
   "url": "https://raw.githubusercontent.com/olegfoks/cutplusdrill/main/CutDrill.exe",
-  "sha256": "88fc039d56133e86a89691368fc6515452aa385a68f761d0d8fc5d2db214dfb6",
-  "notes": "• Lipdukas: papildoma eilutė „PJOVIMAS (be kanto)“ – faktiškai išpjautas dydis\n• Gręžimo šablonų pavadinimai gali būti sutrumpinti (@Vyriai)\n• Frezuojamos kišenės iš centro į išorę, QR: projektas_detalės Nr.",
+  "sha256": "2b1d6c213b04905388d4e9104fa906e225d7beab9c11b54702d22e9cce952d78",
+  "notes": "Kabinetų dialoge naujas mygtukas „Fasadai → Cut+Frame…“: fasadai eksportuojami į Excel/CSV vertikalioje (virtuvės) orientacijoje.",
   "pack_url": "https://raw.githubusercontent.com/olegfoks/cutplusdrill/main/sablonai.json"
 }
