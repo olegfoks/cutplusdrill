@@ -1,7 +1,7 @@
 {
-  "version": "0.960",
+  "version": "0.961",
   "url": "https://raw.githubusercontent.com/olegfoks/cutplusdrill/main/CutDrill.exe",
-  "sha256": "2dc1c975689b28727e74bf431199d8a2eefa50281c805a4561b7dd228bbdd25f",
-  "notes": "• Frezuojamos kišenės (Ø35 vyriai) frezuojamos iš centro į išorę – nebelieka lūžtančių vidurių\n• QR lipduke: projektas_detalės Nr.\n• Atnaujinimų lange mygtukas „Atnaujinti“ dabar veikia iškart\n• Importas: antraštė „Sukti“; lipduke lapo išdėstymas",
+  "sha256": "55a11207dd0ce8419565c3a51e3f9aa5178048785a851f27bc775898a73f5db2",
+  "notes": "• Gręžimo šablono pavadinimas lentelėje gali būti sutrumpintas (pvz. @Vyriai → Vyriai 35), jei vienareikšmiškas\n• Frezuojamos kišenės iš centro į išorę, QR: projektas_detalės Nr., atnaujinimų langas veikia iškart",
   "pack_url": "https://raw.githubusercontent.com/olegfoks/cutplusdrill/main/sablonai.json"
 }
