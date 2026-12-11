@@ -1,7 +1,7 @@
 {
-  "version": "0.963",
+  "version": "0.972",
   "url": "https://raw.githubusercontent.com/olegfoks/cutplusdrill/main/CutDrill.exe",
-  "sha256": "2b1d6c213b04905388d4e9104fa906e225d7beab9c11b54702d22e9cce952d78",
-  "notes": "Kabinetų dialoge naujas mygtukas „Fasadai → Cut+Frame…“: fasadai eksportuojami į Excel/CSV vertikalioje (virtuvės) orientacijoje.",
+  "sha256": "f692a300cf688db85fcdea4cf252fdd4aa2f31c11b7c2b532ec567db990318bc",
+  "notes": "3D spintelės vaizdas su spalvomis, savi spintelių šablonai (standartiniai, spinta, komoda), gręžimo žingsnių skaičius, detalės vaizdas šablonų patikroje, išmanesnis nestingas (sukimo variantai, sunaudoto ploto skaičiavimas).",
   "pack_url": "https://raw.githubusercontent.com/olegfoks/cutplusdrill/main/sablonai.json"
 }
