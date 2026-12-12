@@ -1,7 +1,7 @@
 {
-  "version": "0.974",
+  "version": "0.977",
   "url": "https://raw.githubusercontent.com/olegfoks/cutplusdrill/main/CutDrill.exe",
-  "sha256": "12aeaa30b4b65bc58d2429f6ca4943e80c95ceeb4b296de162fb432044547fc7",
-  "notes": "Šablonų konstruktorius (mygtukai, rodyklės, oranžinė pažymėta detalė); frezavimo įėjimas kampu (45°); 3D: pelė, perspektyva, X/Y/Z ašys, durys atsidaro; spalvų paletė; spintelių šablonai su formulėmis; nesting patobulinimai; CSV importo pataisa.",
+  "sha256": "f7819a7658cdc58444306ab89d1919a026276bc6bc4f5eabaf7a4130a60e048b",
+  "notes": "Šablonų redaktorius: vedlys naujam šablonui (✨), 3D ir detalės vaizdai kartu (pažymėta detalė oranžinė, skylės ir duomenys kairėje), perkėlimas rodyklėmis; frezos įėjimas kampu (45°) su kraštinių atvejų pataisomis; užimto ploto stačiakampis paskutiniame lape; lengvesnis 3D sukimas pele.",
   "pack_url": "https://raw.githubusercontent.com/olegfoks/cutplusdrill/main/sablonai.json"
 }
