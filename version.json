@@ -1,7 +1,7 @@
 {
-  "version": "0.972",
+  "version": "0.974",
   "url": "https://raw.githubusercontent.com/olegfoks/cutplusdrill/main/CutDrill.exe",
-  "sha256": "f692a300cf688db85fcdea4cf252fdd4aa2f31c11b7c2b532ec567db990318bc",
-  "notes": "3D spintelės vaizdas su spalvomis, savi spintelių šablonai (standartiniai, spinta, komoda), gręžimo žingsnių skaičius, detalės vaizdas šablonų patikroje, išmanesnis nestingas (sukimo variantai, sunaudoto ploto skaičiavimas).",
+  "sha256": "12aeaa30b4b65bc58d2429f6ca4943e80c95ceeb4b296de162fb432044547fc7",
+  "notes": "Šablonų konstruktorius (mygtukai, rodyklės, oranžinė pažymėta detalė); frezavimo įėjimas kampu (45°); 3D: pelė, perspektyva, X/Y/Z ašys, durys atsidaro; spalvų paletė; spintelių šablonai su formulėmis; nesting patobulinimai; CSV importo pataisa.",
   "pack_url": "https://raw.githubusercontent.com/olegfoks/cutplusdrill/main/sablonai.json"
 }
